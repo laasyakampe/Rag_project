@@ -1,4 +1,5 @@
- Overview
+Overview
+
 This project implements a Retrieval-Augmented Generation (RAG) based customer support assistant.  
 It answers user queries using a PDF knowledge base and ensures accuracy through semantic retrieval and Human-in-the-Loop (HITL) escalation.
 
