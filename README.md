@@ -47,7 +47,7 @@ requirements.txt
 1. Clone the repository:
 ```
 
-git clone <your-repo-link>
+git clone https://github.com/laasyakampe/Rag_project
 cd rag_bot
 
 ```
