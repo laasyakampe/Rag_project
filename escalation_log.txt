@@ -1,0 +1,21 @@
+
+==============================
+Time: 2026-04-23 15:18:14.039791
+Query: What is an Internship?
+System Answer: one or more machines and providing a particular type of function to clients. A server is the service software running on a single machine.
+Human Answer: the position of a student or trainee who works in an organization, sometimes without pay, in order to gain work experience or satisfy requirements for a qualification
+==============================
+
+==============================
+Time: 2026-04-23 17:35:28.888892
+Query: What is RAG?
+System Answer: The rotational latency is the additional time for the disk to rotate the desired sector to the disk head. The diskbandwidth is the total number of bytes transferred, divided by the total time between the ﬁrst request for service and the completion of the last transfer.
+Human Answer: Retrieval-Augmented Generation (RAG) is a technique that combines information retrieval 
+==============================
+
+==============================
+Time: 2026-04-23 19:26:39.406027
+Query: What is artificial intelligence?
+System Answer: Systems that control scientiﬁc experiments, medical imaging systems, industrial control systems, and certain display systems are real- time systems. This algorithm associates with each process the length of the process’s next CPU burst.
+Human Answer: Artificial intelligence is the simulation of human intelligence processes by machines, such as computer systems.
+==============================

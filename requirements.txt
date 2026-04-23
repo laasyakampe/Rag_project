@@ -1,0 +1,15 @@
+langchain
+langchain-community
+langchain-chroma
+langgraph
+
+chromadb
+
+sentence-transformers
+transformers
+torch
+
+pypdf
+
+scikit-learn
+numpy
